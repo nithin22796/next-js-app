@@ -12,6 +12,7 @@ import { notFound } from 'next/navigation'
 import { Badge } from '@/components/ui/badge'
 import { Button, buttonVariants } from '@/components/ui/button'
 import { getMovieById, movies } from '@/data/movies'
+import WatchlistButton from '@/components/WatchlistButton'
 
 type Props = {
   params: Promise<{ id: string }>
@@ -65,9 +66,7 @@ export default async function MovieDetailPage({ params }: Props) {
           <p className="mb-8 text-lg leading-relaxed text-zinc-600">{movie.description}</p>
 
           <div className="flex gap-3">
-            <Button className="bg-amber-500 text-zinc-900 hover:bg-amber-400">
-              + Add to Watchlist
-            </Button>
+            <WatchlistButton movieId={movie.id} title={movie.title} />
             <Button variant="outline">Share</Button>
           </div>
         </div>
