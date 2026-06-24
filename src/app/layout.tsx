@@ -50,6 +50,14 @@ function Navbar() {
               Genres
             </Link>
           </li>
+          <li>
+            <Link
+              href="/now-playing"
+              className="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900"
+            >
+              Now Playing
+            </Link>
+          </li>
         </ul>
       </nav>
     </header>
