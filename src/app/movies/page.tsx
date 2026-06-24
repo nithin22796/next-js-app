@@ -8,7 +8,11 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { movies } from '@/data/movies'
 
-export default function MoviesPage() {
+export default async function MoviesPage() {
+  // DEMO ONLY — simulates a slow data fetch so loading.tsx is visible
+  // Remove this in a real app
+  await new Promise(r => setTimeout(r, 1500))
+
   return (
     <div className="mx-auto max-w-6xl px-6 py-12">
       <div className="mb-10">
